@@ -1,8 +1,0 @@
-{
-  "name": "EcoBio-Trace",
-  "description": "Multilingual environmental monitoring and water quality AI assistant for nitrates (mg/L), pollutants, and aquatic bio-indicators in Arabic, French, and English.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
